@@ -1,0 +1,7 @@
+{
+  "name": "hermes-social-core",
+  "version": "1.0.0",
+  "description": "Hermes Agent 社交核心插件 — A2A 社交機制 + 共享記憶",
+  "author": "Bryan",
+  "license": "MIT"
+}
